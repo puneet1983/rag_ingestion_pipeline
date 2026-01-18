@@ -1,0 +1,4 @@
+pypdf
+pdfplumber
+sentence-transformers
+qdrant-client

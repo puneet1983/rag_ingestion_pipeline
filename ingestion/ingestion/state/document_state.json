@@ -1,0 +1,15 @@
+{
+  "FLYKITE AIRLINES": {
+    "document_name": "Flykite Airlines",
+    "policy_type": "HR",
+    "current_version": " HRP",
+    "versions": {
+      " HRP": {
+        "checksum": "97ef57f12710258724fab1747e2d46ca1b73262c26097bc0c10f4479556c0189",
+        "file_name": "Flykite Airlines_ HRP.pdf",
+        "ingested_at": "2026-01-18T04:03:37.164931Z",
+        "status": "ACTIVE"
+      }
+    }
+  }
+}
